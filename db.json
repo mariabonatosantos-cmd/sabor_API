@@ -1,0 +1,16 @@
+{
+    "perfil": {
+        "nome": "Maria Elaine",
+        "idade": 15
+    },
+    "endereco": {
+        "bairro": "Bateias",
+        "cidade": "Campo Largo",
+        "estado": "Paraná"
+    },
+    "escolaridade": {
+        "escola": "Otalípio Pereira de Andrade",
+        "curso": "Desenvolvimento de Sitemas",
+        "conclusao": "2026"
+    }
+}
